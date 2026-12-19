@@ -11,12 +11,15 @@ Heart Disease Dataset
 Logistic Regression
 
 ## Results
-Accuracy: (paste your value)
-Precision: (paste your value)
-Recall: (paste your value)
+Accuracy: `0.7951` (79.51%)
+Precision: `0.7563` (75.63%)
+Recall: `0.8738` (87.38%)
 
 ## Confusion Matrix
-(paste your matrix)
+```text
+[[73 29]
+ [13 90]]
+```
 
 ## Explanation
 
@@ -27,3 +30,7 @@ Recall: (paste your value)
 
 ## Conclusion
 The model performs well and understands how evaluation metrics work.
+
+## Context
+- Recorded metrics above match the executed output stored in `Task5.ipynb` (`heart.csv`, 80/20 split).
+- Completed as part of the Elevate Labs AI & ML Internship (guided learning assignment).
